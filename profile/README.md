@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="https://zoff.me/features/music"><strong>Listen together</strong></a> ·
-  <a href="https://zoff.me/features/watch"><strong>Watch together</strong></a> ·
+  <a href="https://zoff.me/discovery/listening"><strong>Listen together</strong></a> ·
+  <a href="https://zoff.me/discovery/watching"><strong>Watch together</strong></a> ·
   <a href="https://zoff.me/discovery/apps">Get the apps</a> ·
   <a href="https://x.com/zoffmusic">Follow on X</a>
 </p>
@@ -47,9 +47,10 @@ autoplay restrictions still apply; Zoff does not bypass them.
 
 ## From your phone to the big screen
 
-Use Zoff in your browser or on iOS and Android phones and tablets. The TV app
-targets Android TV and Samsung Tizen, with a Chromecast receiver and a paired
-web remote for shared-screen playback.
+Use Zoff in your browser, on iOS and Android phones and tablets, or in the
+desktop app for macOS, Windows, and Linux. The TV app targets Android TV and
+Samsung Tizen, with a Chromecast receiver and a paired web remote for
+shared-screen playback.
 
 [Apps and devices](https://zoff.me/discovery/apps) · [Browse music rooms](https://zoff.me/rooms/explore?live=false) · [Browse watch rooms](https://zoff.me/rooms/explore?type=watch&live=false)
 
@@ -57,7 +58,7 @@ web remote for shared-screen playback.
 
 | Repository | What's inside |
 | --- | --- |
-| [vibes-frontend](https://github.com/zoff-music/vibes-frontend) | Web, mobile, TV, Cast, embeds, remote control, and administration, with shared typed APIs and platform-specific UI |
+| [vibes-frontend](https://github.com/zoff-music/vibes-frontend) | Web, desktop, mobile, TV, Cast, embeds, remote control, and administration, with shared typed APIs and platform-specific UI |
 | [vibes-backend](https://github.com/zoff-music/vibes-backend) | Go APIs, Music/Watch room rules, provider integrations, replayable SSE updates, and background workers |
 | [vibes-migrator](https://github.com/zoff-music/vibes-migrator) | PostgreSQL migration history and generated database documentation |
 
